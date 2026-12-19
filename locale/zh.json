@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Blender 建模工作台",
+    "description": "在会话里直接预览、编辑 Sculta 参数化模型：点选部件、附到输入框让 Agent 修改，并导出 GLB / .blend / STL / 3MF / OBJ / PNG。"
+  }
+}

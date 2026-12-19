@@ -1,0 +1,72 @@
+{
+  "name": "dsh-blender-workbench",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Blender-style 3D modeling workbench inside the conversation: preview and edit Sculta models, select parts, attach them to a chat request, and export GLB / .blend / STL / 3MF / OBJ / PNG.",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "icon": "icon.svg",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ppppan9/dsh-blender-workbench.git"
+  },
+  "homepage": "https://github.com/Ppppan9/dsh-blender-workbench#readme",
+  "bugs": {
+    "url": "https://github.com/Ppppan9/dsh-blender-workbench/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "3d",
+    "modeling",
+    "blender",
+    "sculta"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "client.js",
+    "src",
+    "build.mjs",
+    "default-model.sculta",
+    "vendor",
+    "docs",
+    "locale",
+    "icon.svg",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "sculta-3d": "0.4.7"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.187.0"
+  }
+}

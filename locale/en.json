@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Blender Modeling Workbench",
+    "description": "Preview and edit Sculta parametric models inside a conversation: pick a part, attach it to the composer for the agent to change, and export GLB / .blend / STL / 3MF / OBJ / PNG."
+  }
+}

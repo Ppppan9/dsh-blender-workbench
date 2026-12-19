@@ -1,0 +1,6 @@
+# dsh-blender-workbench bundle patch: inserts this package once as a profile layer.
+# The host half serves the workbench routes (/blender-workbench/*); the client half
+# registers the "建模" conversation view, the sidebar shortcut and the @blender chip source.
+- insert:
+    - id: blender-workbench
+      name: 'dsh-blender-workbench'
